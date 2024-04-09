@@ -1,8 +1,9 @@
-# Home
+# SAFE EYE 프로젝트
 
-# Introduction
+# 소개
+
 - [Overview](/wiki/Introduction/Overview)
-- [Getting Started](/wiki/Introduction/Getting-Started)
+- [컨벤션 가이드](/wiki/)
 
 # Apps
 - [Notice](/wiki/Apps/Notice)
