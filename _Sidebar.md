@@ -29,7 +29,7 @@
 - [AWS](/wiki/Deployment/AWS)
 
 # Contributing
-- [VSC-익스텐션-동기화-가이드](/safe-eye/wiki/VSC-익스텐션-동기화-가이드)
+- [VSC-익스텐션-동기화-가이드](/team-proactive/safe-eye/wiki/VSC-익스텐션-동기화-가이드)
 
 # FAQ
 - [Frequently Asked Questions](/wiki/FAQ)
