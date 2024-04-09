@@ -2,9 +2,9 @@
 
 ### 소개
 
-## 🚩 [Overview](/team-proactive/safe-eye/wiki)
+## 🚩 [Overview](/team-proactive/safe-eye/wiki/introduce)
 
-## 🔍 [컨벤션 가이드](/team-proactive/safe-eye/wiki/컨벤션-가이드)
+## 🔍 [컨벤션 가이드](/team-proactive/safe-eye/wiki/컨벤션-가이드-Overview)
 
 ### Apps
 
