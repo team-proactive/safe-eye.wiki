@@ -18,13 +18,15 @@
 
 ## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
 
-## ✨ [App2](/team-proactive/safe-eye/wiki/App2)
+## ✨ [Utils](/team-proactive/safe-eye/wiki/Utils)
 
-## ➕ [Models](/team-proactive/safe-eye/wiki/App2/Models)
+## ➕ [Models](/team-proactive/safe-eye/wiki/Utils/Models)
 
-## ➕ [Views](/team-proactive/safe-eye/wiki/App2/Views)
+## ➕ [Views](/team-proactive/safe-eye/wiki/Utils/Views)
 
-## ➕ [API](/team-proactive/safe-eye/wiki/App2/API)
+## ➕ [API](/team-proactive/safe-eye/wiki/Utils/API)
+
+## ➕ [Uses](/team-proactive/safe-eye/wiki/Utils-Uses)
 
 ### frontend
 
