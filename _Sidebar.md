@@ -16,6 +16,8 @@
 
 ## ➕ [API](/team-proactive/safe-eye/wiki/Notice-API)
 
+## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
+
 ## ✨ [App2](/team-proactive/safe-eye/wiki/App2)
 
 ## ➕ [Models](/team-proactive/safe-eye/wiki/App2/Models)
