@@ -28,6 +28,16 @@
 
 ## ➕ [Uses](/team-proactive/safe-eye/wiki/Utils-Uses)
 
+### ✨ [Accounts](/team-proactive/safe-eye/wiki/Accounts)
+
+## ➕ [Models](/team-proactive/safe-eye/wiki/Accounts-Models)
+
+## ➕ [Views](/team-proactive/safe-eye/wiki/Accounts-Views)
+
+## ➕ [API](/team-proactive/safe-eye/wiki/Accounts-API)
+
+## ➕ [Uses](/team-proactive/safe-eye/wiki/Accounts-Uses)
+
 ### frontend
 
 ### Deployment
