@@ -10,8 +10,6 @@
 
 ### ✨ [Notice](/team-proactive/safe-eye/wiki/Apps/Notice)
 
-## ➕ [Overview](/team-proactive/safe-eye/wiki/Apps/Notice/Overview)
-
 ## ➕ [Models](/team-proactive/safe-eye/wiki/Apps/Notice/Models)
 
 ## ➕ [Views](/team-proactive/safe-eye/wiki/Apps/Notice/Views)
@@ -19,8 +17,6 @@
 ## ➕ [API](/team-proactive/safe-eye/wiki/Apps/Notice/API)
 
 ## ✨ [App2](/team-proactive/safe-eye/wiki/Apps/App2)
-
-## ➕ [Overview](/team-proactive/safe-eye/wiki/Apps/App2/Overview)
 
 ## ➕ [Models](/team-proactive/safe-eye/wiki/Apps/App2/Models)
 
