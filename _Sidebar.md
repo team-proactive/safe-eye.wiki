@@ -6,7 +6,7 @@
 - [컨벤션 가이드](/team-proactive/safe-eye/wiki)
 
 # Apps
-- [Notice](/wiki/Apps/Notice)
+- ## [Notice](/wiki/Apps/Notice)
   - [Overview](/wiki/Apps/Notice/Overview)
   - [Models](/wiki/Apps/Notice/Models)
   - [Views](/wiki/Apps/Notice/Views)
@@ -29,6 +29,8 @@
 - [AWS](/wiki/Deployment/AWS)
 
 # Contributing
+- [사람행동-영상-데이터-정보-간단-가이드](/team-proactive/safe-eye/wiki/사람행동-영상-데이터-정보-간단-가이드)
+- [깃-관리-및-커밋-가이드](/team-proactive/safe-eye/wiki/깃-관리-및-커밋-가이드)
 - [VSC-익스텐션-동기화-가이드](/team-proactive/safe-eye/wiki/VSC-익스텐션-동기화-가이드)
 
 # FAQ
