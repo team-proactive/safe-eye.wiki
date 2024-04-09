@@ -29,8 +29,7 @@
 - [AWS](/wiki/Deployment/AWS)
 
 # Contributing
-- [Guidelines](/wiki/Contributing/Guidelines)
-- [Code of Conduct](/wiki/Contributing/Code-of-Conduct)
+- [VSC-익스텐션-동기화-가이드](/safe-eye/wiki/VSC-익스텐션-동기화-가이드)
 
 # FAQ
 - [Frequently Asked Questions](/wiki/FAQ)
