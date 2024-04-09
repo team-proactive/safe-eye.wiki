@@ -3,7 +3,7 @@
 # 소개
 
 - [Overview](/wiki/Introduction/Overview)
-- [컨벤션 가이드](/wiki/)
+- [컨벤션 가이드](/safe-eye/wiki/)
 
 # Apps
 - [Notice](/wiki/Apps/Notice)
