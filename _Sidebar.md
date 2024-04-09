@@ -2,7 +2,7 @@
 
 # 소개
 
-- [Overview](/wiki/Introduction/Overview)
+- [Overview](/team-proactive/safe-eye/wiki)
 - [컨벤션 가이드](/team-proactive/safe-eye/wiki)
 
 # Apps
