@@ -8,21 +8,21 @@
 
 ### Apps
 
-### ✨ [Notice](/team-proactive/safe-eye/wiki/Apps/Notice)
+### ✨ [Notice](/team-proactive/safe-eye/wiki/Notice)
 
-## ➕ [Models](/team-proactive/safe-eye/wiki/Apps/Notice/Models)
+## ➕ [Models](/team-proactive/safe-eye/wiki/Notice-Models)
 
-## ➕ [Views](/team-proactive/safe-eye/wiki/Apps/Notice/Views)
+## ➕ [Views](/team-proactive/safe-eye/wiki/Notice-Views)
 
-## ➕ [API](/team-proactive/safe-eye/wiki/Apps/Notice/API)
+## ➕ [API](/team-proactive/safe-eye/wiki/Notice-API)
 
-## ✨ [App2](/team-proactive/safe-eye/wiki/Apps/App2)
+## ✨ [App2](/team-proactive/safe-eye/wiki/App2)
 
-## ➕ [Models](/team-proactive/safe-eye/wiki/Apps/App2/Models)
+## ➕ [Models](/team-proactive/safe-eye/wiki/App2/Models)
 
-## ➕ [Views](/team-proactive/safe-eye/wiki/Apps/App2/Views)
+## ➕ [Views](/team-proactive/safe-eye/wiki/App2/Views)
 
-## ➕ [API](/team-proactive/safe-eye/wiki/Apps/App2/API)
+## ➕ [API](/team-proactive/safe-eye/wiki/App2/API)
 
 ### frontend
 
