@@ -8,7 +8,7 @@
 
 ### Apps
 
-## ✨ [Notice](/team-proactive/safe-eye/wiki/Apps/Notice)
+### ✨ [Notice](/team-proactive/safe-eye/wiki/Apps/Notice)
 
 ## ➕ [Overview](/team-proactive/safe-eye/wiki/Apps/Notice/Overview)
 
