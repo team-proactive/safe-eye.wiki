@@ -39,8 +39,7 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
     custom_404_message = "해당 알람을 찾을 수 없습니다."
 ```
 - 코드 설명<br>
-AlarmViewSet에서 Custom404Mixin과 IsAuthorOrReadOnly 권한 클래스를 사용하여 404 에러 처리와 권한 관리를 커스터마이징할 수 있습니다.<br> 
-그리고 CustomPageNumberPagination을 사용하여 페이지네이션 기능을 추가할 수 있습니다.
+AlarmViewSet에서 Custom404Mixin과 IsAuthorOrReadOnly 권한 클래스를 사용하여 404 에러 처리와 권한 관리를 커스터마이징할 수 있습니다. 그리고 CustomPageNumberPagination을 사용하여 페이지네이션 기능을 추가할 수 있습니다.
 
 ## API
 
