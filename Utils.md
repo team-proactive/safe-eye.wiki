@@ -20,7 +20,6 @@ Alarm 모델에서 TagMixin과 StatusMixin을 상속받아 사용하면, Alarm �
 이를 통해 알람 데이터에 태그와 상태를 분류하고 관리할 수 있습니다.
 
 ## Views
-
 - TagViewSet과 StatusViewSet<br>
   TagViewSet과 StatusViewSet은 각각 Tag 모델과 Status 모델에 대한 CRUD 작업을 수행합니다.
 
@@ -42,7 +41,6 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
 AlarmViewSet에서 Custom404Mixin과 IsAuthorOrReadOnly 권한 클래스를 사용하여 404 에러 처리와 권한 관리를 커스터마이징할 수 있습니다. 그리고 CustomPageNumberPagination을 사용하여 페이지네이션 기능을 추가할 수 있습니다.
 
 ## API
-
 - /tags/와 /status/ 엔드포인트<br>
   /tags/ 엔드포인트를 통해 태그 목록을 조회하거나 새로운 태그를 생성할 수 있습니다.<br>
   /status/ 엔드포인트를 통해 상태 목록을 조회하거나 새로운 상태를 생성할 수 있습니다.<br>
