@@ -81,8 +81,7 @@ class CustomUser(AbstractBaseUser, PermissionsMixin, TagMixin, StatusMixin):
 ```
 
 - 코드 설명<br>
-CustomUser 모델에서 TagMixin과 StatusMixin을 상속받아 사용하면, 사용자 계정에 태그와 상태 기능을 추가할 수 있습니다.<br>
-이를 통해 사용자 계정을 분류하고 관리할 수 있습니다.<br>
+CustomUser 모델에서 TagMixin과 StatusMixin을 상속받아 사용하면, 사용자 계정에 태그와 상태 기능을 추가할 수 있습니다. 이를 통해 사용자 계정을 분류하고 관리할 수 있습니다.<br>
 
 - 예시 코드
 ```python
