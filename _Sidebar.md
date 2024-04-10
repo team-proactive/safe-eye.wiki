@@ -38,6 +38,16 @@
 
 ## ➕ [Uses](/team-proactive/safe-eye/wiki/Accounts-Uses)
 
+### ✨ [Media](/team-proactive/safe-eye/wiki/Notice)
+
+## ➕ [Models](/team-proactive/safe-eye/wiki/Notice-Models)
+
+## ➕ [Views](/team-proactive/safe-eye/wiki/Notice-Views)
+
+## ➕ [API](/team-proactive/safe-eye/wiki/Notice-API)
+
+## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
+
 ### frontend
 
 ### Deployment
