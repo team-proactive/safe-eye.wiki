@@ -48,6 +48,16 @@
 
 ## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
 
+### ✨ [Alarm](/team-proactive/safe-eye/wiki/Alarm)
+
+## ➕ [Models](/team-proactive/safe-eye/wiki/Alarm#Models)
+
+## ➕ [Views](/team-proactive/safe-eye/wiki/Alarm#Views)
+
+## ➕ [API](/team-proactive/safe-eye/wiki/Alarm#API)
+
+## ➕ [Uses](/team-proactive/safe-eye/wiki/Alarm#Uses)
+
 ### frontend
 
 ### Deployment
