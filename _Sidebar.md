@@ -19,14 +19,10 @@
 ## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
 
 ## ✨ [Utils](/team-proactive/safe-eye/wiki/Utils)
-
-## ➕ [Models](/team-proactive/safe-eye/wiki/Utils#Models)
-
-## ➕ [Views](/team-proactive/safe-eye/wiki/Utils#Views)
-
-## ➕ [API](/team-proactive/safe-eye/wiki/Utils#API)
-
-## ➕ [Uses](/team-proactive/safe-eye/wiki/Utils#Uses)
+- ### ➕ [Models](/team-proactive/safe-eye/wiki/Utils#Models)
+- ### ➕ [Views](/team-proactive/safe-eye/wiki/Utils#Views)
+- ### ➕ [API](/team-proactive/safe-eye/wiki/Utils#API)
+- ### ➕ [Uses](/team-proactive/safe-eye/wiki/Utils#Uses)
 
 ### ✨ [Accounts](/team-proactive/safe-eye/wiki/Accounts)
 
