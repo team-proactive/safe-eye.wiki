@@ -105,6 +105,6 @@ class NoticeViewSet(Custom404Mixin, viewsets.ModelViewSet):
     custom_404_message = "해당 공지사항을 찾을 수 없습니다."
 ```
 
-- 코드 설명
+- 코드 설명<br>
 NoticeViewSet에서 Custom404Mixin을 사용하여 404 에러 처리를 커스터마이징할 수 있습니다.<br> 
 custom_404_message 속성을 통해 사용자 정의 에러 메시지를 설정할 수 있습니다.
