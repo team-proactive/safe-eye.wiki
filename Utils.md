@@ -36,8 +36,7 @@ class Alarm(TagMixin, StatusMixin, models.Model):
     ...
 )
 ```
-위의 코드처럼 모델에서 `TagMixin`과 `StatusMixin`을 상속받아 사용하면, `Alarm` 모델에 태그와 상태 기능을 쉽게 추가할 수 있습니다.<br> 
-이를 통해 알람 데이터에 태그와 상태를 분류하고 관리할 수 있습니다.
+위의 코드처럼 모델에서 `TagMixin`과 `StatusMixin`을 상속받아 사용하면, `Alarm` 모델에 태그와 상태 기능을 쉽게 추가할 수 있고, 알람 데이터에 태그와 상태를 분류하고 관리할 수 있습니다.
 
 ## Views
 ### `TagViewSet`과 `StatusViewSet`<br>
