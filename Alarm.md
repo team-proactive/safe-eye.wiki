@@ -21,7 +21,7 @@
 ### ＊`AlarmTypeViewSet`
 `AlarmTypeViewSet`은 `AlarmType` 모델에 대한 `CRUD` 작업을 수행하는 `ViewSet`입니다.
 
-- 예시 코드
+예시 코드
 ```python
 
 # alarm/views.py
@@ -42,7 +42,6 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
         else:
             serializer.save()
 ```
-- 코드 설명<br>
 `AlarmViewSet`에서 `Custom404Mixin`과 `IsAuthorOrReadOnly` 권한 클래스를 사용하여 404 에러 처리와 권한 관리를 커스터마이징하였습니다. 그리고 `perform_create` 메서드를 오버라이드하여 슈퍼유저인 경우에만 알람 작성자를 설정할 수 있도록 하였습니다.
 
 ## `API`
@@ -86,7 +85,6 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
 1. 알람 생성 및 관리<br>
 `CCTV` 영상 분석 결과에 따라 알람을 생성하고 관리할 수 있습니다.
 
-- 추천 예시 코드
 ```python
 
 # media/views.py
@@ -125,13 +123,11 @@ class MediaFileViewSet(viewsets.ModelViewSet):
         else:
             return "OT"  # 기타
 ```
-- 코드 설명<br> 
 `MediaFileViewSet`에 `detect_objects` 액션을 추가하여 미디어 파일에 대한 객체 탐지를 수행합니다. 탐지된 객체에 따라 알람을 생성하고, 해당 알람에 미디어 파일의 `ID`를 태그로 추가합니다. `get_alarm_type` 메서드를 통해 탐지된 객체에 따라 적절한 알람 유형을 결정합니다.
 
 2. 알람 필터링 및 검색<br>
 알람을 유형, 사용자 등으로 필터링하여 조회할 수 있습니다.
 
-- 추천 예시 코드
 ```python
 
 # alarm/views.py
@@ -156,13 +152,11 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
     filter_class = AlarmFilter
     custom_404_message = "해당 알람을 찾을 수 없습니다."
 ```
-- 코드 설명<br>
 `AlarmFilter` 클래스를 정의하여 알람을 필터링할 수 있는 필드를 지정합니다. `alarm_type`과 `user` 필드를 사용하여 알람 유형과 사용자로 필터링할 수 있으며, `created_at_min`과 `created_at_max` 필드를 사용하여 생성 날짜 범위로 필터링할 수 있습니다. `AlarmViewSet`에서 `filter_class` 속성에 `AlarmFilter`를 지정하여 필터링 기능을 활성화합니다.
 
 3. 알람 통계 및 대시보드<br>
 알람 데이터를 기반으로 통계 정보를 생성하고 대시보드에 표시할 수 있습니다.
 
-- 추천 예시 코드
 ```python
 
 # alarm/views.py
@@ -197,5 +191,4 @@ class DashboardView(APIView):
         }
         return Response(data)
 ```
-- 코드 설명<br>
 `AlarmViewSet`에 `stats` 액션을 추가하여 알람 유형별 개수를 반환하는 `API`를 제공합니다. `DashboardView`에서는 전체 알람 개수, 알람 유형별 통계, 최신 알람 목록 등의 정보를 조합하여 대시보드에 필요한 데이터를 반환합니다.
