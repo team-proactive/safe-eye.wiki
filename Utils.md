@@ -4,7 +4,7 @@ Utils 앱은 Safe Eye 프로젝트에서 공통적으로 사용되는 기능들�
 
 ## Models
 
-### `Tag` 모델과 `Status` 모델<br>
+### ＊ `Tag` 모델과 `Status` 모델<br>
 `Tag` 모델과 `Status` 모델은 `GenericForeignKey`를 사용하여 다양한 모델에 `Tag` 와 `Status` 를 추가할 수 있습니다.<br><br>
 
 예시 코드<br>
@@ -21,7 +21,7 @@ status = Status.objects.create(
 ```
 `Status` 모델 사용법을 간단한 예시로 넣어봤습니다. `Tag` 모델도 사용법은 비슷합니다. `Status` 모델은 여러 다른 모델에 상태를 추가할 수 있게 하려고 만들었습니다. `available` 필드가 있어서 사용 가능 여부를 나타낼 수 있습니다.
 
-### `TagMixin`과 `StatusMixin`<br>
+### ＊ `TagMixin`과 `StatusMixin`<br>
 `TagMixin`과 `StatusMixin`은 모델에 태그와 상태 기능을 추가하기 위한 추상 모델입니다. 모델에서 이 `Mixin`을 상속받으면 `Tag` 와 `Status` 를 연결할 수 있습니다. `Tag` 와 `Status` 모델을 그대로 사용할 수도 있지만 이렇게 `Mixin`을 만든 것은 좀 더 다양한 모델에 사용될 수도 있어서 만들었습니다. `Tag`와 `Status`를 여러 모델에서 사용해야 하고, 모델 간의 관계를 낮추고, 부담을 줄인다는 면에서는 `Mixin` 을 사용하는 것이 좋을 수 있습니다.<br>
 (대규모 프로젝트에서 모델 간의 관계가 많이 추가된다면 쿼리 성능 저하가 발생할 수 있습니다.)<br> 
 프로젝트가 크지 않고 `Tag` 와 `Status` 사용하는 모델이 적다면 `Mixin` 없이 `Tag` 와 `Status` 모델을 사용하는 것이 더 좋을 수 있습니다.<br><br>
@@ -39,7 +39,7 @@ class Alarm(TagMixin, StatusMixin, models.Model):
 위의 코드처럼 모델에서 `TagMixin`과 `StatusMixin`을 상속받아 사용하면, `Alarm` 모델에 태그와 상태 기능을 쉽게 추가할 수 있고, 알람 데이터에 태그와 상태를 분류하고 관리할 수 있습니다.
 
 ## Views
-### `TagViewSet`과 `StatusViewSet`<br>
+### ＊ `TagViewSet`과 `StatusViewSet`<br>
 `TagViewSet`과 `StatusViewSet`은 각각 `Tag` 모델과 `Status` 모델에 대한 `CRUD` 작업을 수행합니다.<br>
 
 ```python
@@ -67,7 +67,7 @@ class StatusViewSet(viewsets.ModelViewSet):
 `TagViewSet`과 `StatusViewSet`은 `Django REST Framework`의 `ModelViewSet`을 상속받아 구현되고, `Tag` 모델과 `Status` 모델에 대한 `CRUD` 작업을 처리할 수 있습니다. `urls.py` 에서 `ViewSet`을 라우터에 등록하면 API 엔드포인트가 생성됩니다. API 엔드포인트를 통해 `Tag`와 `Status` 모델에 대한 `CRUD` 작업을 수행할 수 있고, `HTTP` 요청을 보낼 수 있습니다. 이를 통해 필요한 데이터를 효과적으로 조회하고 관리할 수 있습니다.
 
 ## API
-### TagViewSet<br>
+### ＊ TagViewSet<br>
 `GET /tags/` Tag 객체의 목록을 조회합니다.<br> 
 `POST /tags/` 새로운 Tag 객체를 생성합니다.<br>
 `GET /tags/{id}/` 특정 Tag 객체의 상세 정보를 조회합니다.<br>
@@ -83,7 +83,7 @@ class StatusViewSet(viewsets.ModelViewSet):
 `GET /statuses/?available=true` available이 true인 Status 객체만 조회합니다.<br>
 `GET /tags/?page=1&page_size=10` Tag 객체의 첫 번째 페이지를 조회하고, 페이지당 10개의 객체를 반환합니다.<br>
 
-### StatusViewSet
+### ＊ StatusViewSet
 `GET /status/` Status 객체의 목록을 조회합니다. 페이지네이션과 필터링을 지원합니다.<br>
 `POST /status/` 새로운 Status 객체를 생성합니다.<br>
 `GET /status/{id}/` 특정 Status 객체의 상세 정보를 조회합니다.<br>
@@ -101,7 +101,7 @@ class StatusViewSet(viewsets.ModelViewSet):
 `GET /status/?object_id=42` object_id가 42인 Status 객체만 조회합니다.<br>
 
 ## Uses
-### `Custom404Mixin`<br>
+### ＊ `Custom404Mixin`<br>
 `Custom404Mixin`을 사용하여 404 에러 처리를 커스터마이징할 수 있습니다.<br>
 
 예시 코드
@@ -120,7 +120,7 @@ class NoticeViewSet(Custom404Mixin, viewsets.ModelViewSet):
 `NoticeViewSet`에서 `Custom404Mixin`을 사용하여 404 에러 처리를 커스터마이징할 수 있습니다.<br> 
 `custom_404_message` 속성을 통해 사용자 정의 에러 메시지를 설정할 수 있습니다.
 
-### `serializer` 사용<br>
+### ＊ `serializer` 사용<br>
 
 예시 코드
 ```python
@@ -149,7 +149,7 @@ class AlarmSerializer(serializers.ModelSerializer):
 ```
 `AlarmSerializer`에서 `TagSerializer`와 `StatusSerializer`를 사용하여 태그와 상태 정보를 직렬화할 수 있고, 알람 데이터와 함께 관련된 태그와 상태 정보를 API 응답에 포함시킬 수도 있습니다.
 
-### `IsAuthorOrReadOnly`<br>
+### ＊ `IsAuthorOrReadOnly`<br>
 `IsAuthorOrReadOnly` 클래스는 `Django REST framework`의 사용자 정의 권한 클래스입니다.<br>
 
 예시코드
@@ -170,7 +170,7 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
 3. 인증된 사용자의 역할이 `admin` 또는 `superuser`인 경우, 해당 객체의 소유자(작성자)와 일치하는 경우에만 권한을 허용합니다.
 4. 인증된 사용자의 역할이 `admin` 또는 `superuser`가 아닌 경우, 권한을 거부합니다.
 
-### `CustomPageNumberPagination`
+### ＊ `CustomPageNumberPagination`
 `CustomPageNumberPagination`은 페이지 크기를 조정할 수 있는 사용자 정의 페이지네이션 클래스입니다. 뷰에서 이 페이지네이션 클래스를 사용하면 클라이언트에서 페이지 크기를 지정할 수 있습니다.
 
 예시코드
