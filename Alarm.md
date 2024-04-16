@@ -82,7 +82,7 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
 `DELETE /alarm-types/{id}/` 특정 `AlarmType` 객체를 삭제합니다.<br>
 
 ## `Uses`
-1. 알람 생성 및 관리<br>
+### *알람 생성 및 관리<br>
 `CCTV` 영상 분석 결과에 따라 알람을 생성하고 관리할 수 있습니다.
 
 ```python
@@ -125,7 +125,7 @@ class MediaFileViewSet(viewsets.ModelViewSet):
 ```
 `MediaFileViewSet`에 `detect_objects` 액션을 추가하여 미디어 파일에 대한 객체 탐지를 수행합니다. 탐지된 객체에 따라 알람을 생성하고, 해당 알람에 미디어 파일의 `ID`를 태그로 추가합니다. `get_alarm_type` 메서드를 통해 탐지된 객체에 따라 적절한 알람 유형을 결정합니다.
 
-2. 알람 필터링 및 검색<br>
+### *알람 필터링 및 검색<br>
 알람을 유형, 사용자 등으로 필터링하여 조회할 수 있습니다.
 
 ```python
@@ -154,7 +154,7 @@ class AlarmViewSet(Custom404Mixin, viewsets.ModelViewSet):
 ```
 `AlarmFilter` 클래스를 정의하여 알람을 필터링할 수 있는 필드를 지정합니다. `alarm_type`과 `user` 필드를 사용하여 알람 유형과 사용자로 필터링할 수 있으며, `created_at_min`과 `created_at_max` 필드를 사용하여 생성 날짜 범위로 필터링할 수 있습니다. `AlarmViewSet`에서 `filter_class` 속성에 `AlarmFilter`를 지정하여 필터링 기능을 활성화합니다.
 
-3. 알람 통계 및 대시보드<br>
+### *알람 통계 및 대시보드<br>
 알람 데이터를 기반으로 통계 정보를 생성하고 대시보드에 표시할 수 있습니다.
 
 ```python
