@@ -10,16 +10,6 @@
 
 ### Apps
 
-### ✨ [Notice](/team-proactive/safe-eye/wiki/Notice)
-
-## ➕ [Models](/team-proactive/safe-eye/wiki/Notice-Models)
-
-## ➕ [Views](/team-proactive/safe-eye/wiki/Notice-Views)
-
-## ➕ [API](/team-proactive/safe-eye/wiki/Notice-API)
-
-## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
-
 ### ✨ [Utils](/team-proactive/safe-eye/wiki/Utils)
 
 ## ➕ [Models](/team-proactive/safe-eye/wiki/Utils#Models)
@@ -59,6 +49,16 @@
 ## ➕ [API](/team-proactive/safe-eye/wiki/Alarm#API)
 
 ## ➕ [Uses](/team-proactive/safe-eye/wiki/Alarm#Uses)
+
+### ✨ [Notice](/team-proactive/safe-eye/wiki/Notice)
+
+## ➕ [Models](/team-proactive/safe-eye/wiki/Notice-Models)
+
+## ➕ [Views](/team-proactive/safe-eye/wiki/Notice-Views)
+
+## ➕ [API](/team-proactive/safe-eye/wiki/Notice-API)
+
+## ➕ [Uses](/team-proactive/safe-eye/wiki/Notice-Uses)
 
 ### frontend
 
