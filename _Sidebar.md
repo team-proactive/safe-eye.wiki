@@ -76,8 +76,6 @@
 
 ## 🔍 [브랜치 천략 가이드](https://github.com/team-proactive/safe-eye/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-## 📝 [VSC 익스텐션 동기화 가이드](/team-proactive/safe-eye/wiki/VSC-익스텐션-동기화-가이드)
-
 ### FAQ
 
 ## 🚩 [Frequently Asked Questions](/team-proactive/safe-eye/wiki/FAQ)
